@@ -1,0 +1,11 @@
+Abstract
+
+Spotify Song Popularity Prediction Using Machine Learning
+
+The Spotify Song Popularity Prediction project aims to predict the popularity of a song based on its audio features using machine learning techniques. With the rapid growth of music streaming platforms, understanding the factors that influence a song's popularity has become valuable for artists, producers, and music recommendation systems. This project uses features such as danceability, energy, loudness, tempo, acousticness, speechiness, instrumentalness, liveness, and valence to build predictive models.
+
+The dataset is obtained from Kaggle and undergoes data preprocessing, including handling missing values, removing duplicates, and selecting relevant features. Exploratory Data Analysis (EDA) is performed to understand the relationships between audio features and song popularity. Various regression algorithms, including Linear Regression, Random Forest Regressor, and XGBoost Regressor, are trained and evaluated using performance metrics such as Mean Absolute Error (MAE), Root Mean Squared Error (RMSE), and R² Score.
+
+The model with the best performance is selected to predict the popularity score of new songs based on their audio characteristics. This project demonstrates the practical application of machine learning in music analytics and recommendation systems, providing insights into the audio features that contribute most to a song's popularity.
+
+Keywords: Machine Learning, Spotify, Song Popularity Prediction, Regression, Random Forest, XGBoost, Audio Features, Data Analysis.
